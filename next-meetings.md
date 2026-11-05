@@ -11,7 +11,7 @@ title: Next meetings
 # Next meetings 
 [visio](https://visio.numerique.gouv.fr/kvx-fogn-rss) (permanent link for 2026-2027) at 10:30am
 
-n°67. 27 Nov. 2026: [Hélène Ratiney](https://www.creatis.insa-lyon.fr/site/fr/users/ratiney) Upcoming projects on the 7 Tesla scanner in Lyon (Creatis Lab, Lyon)
+n°67. 27 Nov. 2026: [Hélène Ratiney](https://www.creatis.insa-lyon.fr/site/fr/users/ratiney) Presentation of the CREATIS NMR and Optics (MAGICS) team: examples of developments, from methodology to MRI applications (Creatis Lab, Lyon)
 
 n°68. 18 Dec. 2026: [Laurie-Anne Sapey-Triomphe](https://www.la-sapeytriomphe.fr/) (CRNL, CAP team) for feedbacks on a upcoming study about "structural correlates of hierarchical predictive processing in autism".
 
