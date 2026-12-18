@@ -12,7 +12,7 @@ title: Past meetings
 
 List of past meetings and associated presentations (downloadable slides).
 
-- **2026/12** - n°69 - 
+- **2026/12** - n°69 - [Laurie-Anne Sapey-Triomphe](https://www.la-sapeytriomphe.fr/) (CRNL, CAP team) presented an upcoming study about "structural correlates of hierarchical predictive processing in autism" & [Manel Merabet Zennadi](https://www.cophyteam.fr/people) (CRNL, COPHY team) who presented her work, entitled "Study of the pituitary gland: structure, function, and MRI atlas".
 
 - **2026/11** - n°68 - [Hélène Ratiney](https://www.creatis.insa-lyon.fr/site/fr/users/ratiney) from CREATIS lab (Lyon). She presented "NMR and Optics (MAGICS) team: examples of developments, from methodology to MRI applications"
 
