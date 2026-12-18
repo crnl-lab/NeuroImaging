@@ -11,8 +11,6 @@ title: Next meetings
 # Next meetings 
 [visio](https://visio.numerique.gouv.fr/kvx-fogn-rss) (permanent link for 2026-2027) at 10:30am
 
-n°68. 18 Dec. 2026: [Laurie-Anne Sapey-Triomphe](https://www.la-sapeytriomphe.fr/) (CRNL, CAP team) for feedbacks on a upcoming study about "structural correlates of hierarchical predictive processing in autism".
-
  -- 08 Jan. 2027: Scientific symposium on 7-tesla MRI scanner, Lyon -- 
 
 n°69. 22 Jan. 2027: special meeting for new students & new colleagues @CRNL in collab. with the IT department
