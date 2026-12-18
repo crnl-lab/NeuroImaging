@@ -13,15 +13,15 @@ title: Next meetings
 
  -- 08 Jan. 2027: Scientific symposium on 7-tesla MRI scanner, Lyon -- 
 
-n°69. 22 Jan. 2027: special meeting for new students & new colleagues @CRNL in collab. with the IT department
+n°70. 22 Jan. 2027: special meeting for new students & new colleagues @CRNL in collab. with the IT department
 
-n°70. 12 Feb. 2027
+n°71. 12 Feb. 2027
 
-n°71. 26 March 2027
+n°72. 26 March 2027
 
-n°72. 30 April 2027
+n°73. 30 April 2027
 
-n°73. 28 May 2027: [Fabien Schneider](https://www.univ-st-etienne.fr/fr/tape/notre-equipe.html) (TAPE Unit, Université Jean Monnet, St. Étienne) "Equivalence of tbfMRI and rsfMRI in Evaluating Language Lateralization in Patients with intractable Temporal Lobe Epilepsy"
+n°74. 28 May 2027: [Fabien Schneider](https://www.univ-st-etienne.fr/fr/tape/notre-equipe.html) (TAPE Unit, Université Jean Monnet, St. Étienne) "Equivalence of tbfMRI and rsfMRI in Evaluating Language Lateralization in Patients with intractable Temporal Lobe Epilepsy"
 
-n°74. 25 June 2027
+n°75. 25 June 2027
 
